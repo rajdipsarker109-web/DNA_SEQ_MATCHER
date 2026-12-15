@@ -1,0 +1,9 @@
+
+# DNA Sequence Matcher and Analyzer
+# Python 3.13 or compatible Python 3 version
+#
+# No external packages are currently required.
+# Uses built-in Python modules and Tkinter for the GUI.
+
+matplotlib
+
